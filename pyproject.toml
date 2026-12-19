@@ -2,7 +2,6 @@
 name = "korea-finance-toolkit"
 version = "1.0.0"
 description = "Korean bank codes, bank account format validation, SWIFT/BIC lookup, and KRX trading calendar (holidays, settlement, derivatives expiry) as an MCP server."
-readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "fastmcp>=2.13,<3",

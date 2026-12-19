@@ -13,6 +13,3 @@ build:
 startCommand:
   type: http
   command: .venv/bin/python -m korea_finance_toolkit.server
-
-configSchema:
-  source: code
