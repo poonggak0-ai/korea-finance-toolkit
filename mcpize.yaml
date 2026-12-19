@@ -12,4 +12,4 @@ build:
 
 startCommand:
   type: http
-  command: .venv/bin/python -m korea_finance_toolkit.server
+  command: .venv/bin/python main.py
