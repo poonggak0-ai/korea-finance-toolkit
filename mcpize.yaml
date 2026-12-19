@@ -1,0 +1,18 @@
+version: 1
+name: korea-finance-toolkit
+runtime: python
+entry: src/korea_finance_toolkit/server.py
+description: >-
+  Korean bank codes, bank account-number format validation, bank identification, SWIFT/BIC lookup,
+  plus KRX trading calendar, T+2 settlement dates and derivatives expiry. Offline, deterministic,
+  no API keys and no network calls.
+
+build:
+  install: uv sync --frozen --no-dev
+
+startCommand:
+  type: http
+  command: .venv/bin/python -m korea_finance_toolkit.server
+
+configSchema:
+  source: code
